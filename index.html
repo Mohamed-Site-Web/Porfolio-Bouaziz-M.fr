@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mohamed Bouaziz — Développement web, création, montage vidéo</title>
+  <meta name="description" content="Portfolio de Mohamed Bouaziz, étudiant en BUT MMI à Béziers : développement web, création visuelle et montage vidéo. Disponible en stage dès avril 2027.">
+  <meta name="theme-color" content="#02030f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/logo-mb-96.png">
+  <link rel="stylesheet" href="styles.css?v=18">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="main.js?v=11" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projets">Aller aux projets</a>
+
+  <!-- Sprite d'icônes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 7.5h4M3 12h18M3 16.5h4M17 7.5h4M17 16.5h4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z"/><path class="wave" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-clap" viewBox="0 0 24 24"><path d="M3 10h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m3 10 1.2-4.6a2 2 0 0 1 2.4-1.4L19 7.3 3 10M8.5 4.8 7 9.6M14 6.3l-1.5 4.8"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 7h3.5L9 4.5h6L16.5 7H20a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.8"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a3 3 0 0 1 6 0V17"/></symbol>
+  </svg>
+
+  <!-- ============ NAV (bureau) ============ -->
+  <header class="top" id="top">
+    <a class="logo" href="#accueil" data-sfx="tick" aria-label="Mohamed Bouaziz, retour en haut"><img src="assets/logo-mb-96.png" alt="" width="54" height="32"></a>
+    <nav class="top-links" aria-label="Navigation principale">
+      <a href="#accueil" data-sfx="tick">Accueil</a>
+      <a href="#projets" data-sfx="tick">Projets</a>
+      <a href="#apropos" data-sfx="tick">À propos</a>
+    </nav>
+    <div class="top-actions">
+      <button class="sound-btn" type="button" aria-pressed="true" aria-label="Couper les sons">
+        <svg class="ic on"><use href="#i-sound"/></svg>
+        <svg class="ic off"><use href="#i-mute"/></svg>
+      </button>
+      <a class="btn btn-light btn-sm" href="#contact" data-sfx="tick">Contact</a>
+    </div>
+  </header>
+
+  <!-- ============ TAB BAR (mobile) ============ -->
+  <nav class="tabbar" aria-label="Navigation mobile">
+    <a href="#accueil" data-sfx="tick" aria-current="true"><svg class="ic"><use href="#i-home"/></svg>Accueil</a>
+    <a href="#projets" data-sfx="tick"><svg class="ic"><use href="#i-film"/></svg>Projets</a>
+    <a href="#apropos" data-sfx="tick"><svg class="ic"><use href="#i-info"/></svg>À propos</a>
+    <a href="#contact" data-sfx="tick"><svg class="ic"><use href="#i-mail"/></svg>Contact</a>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="accueil">
+      <div class="hero-media" aria-hidden="true">
+        <!-- Vidéo de fond : remplace les fichiers dans assets/ pour changer de showreel -->
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/showreel-poster.jpg?v=4">
+          <source src="assets/showreel-mobile.mp4?v=4" type="video/mp4" media="(max-width: 760px)">
+          <source src="assets/showreel.mp4?v=4" type="video/mp4">
+        </video>
+        <div class="grain"></div>
+        <div class="hero-shade"></div>
+      </div>
+
+      <div class="hero-in">
+        <h1 class="hero-title" aria-label="Mohamed Bouaziz">
+          <span class="line"><span class="word">Mohamed</span></span>
+          <span class="line"><span class="word">Bouaziz</span></span>
+        </h1>
+        <p class="hero-sub reveal-hero">Étudiant en BUT MMI à Béziers. Je développe des sites et des jeux, je crée des visuels et je monte des vidéos.</p>
+        <div class="hero-cta reveal-hero">
+          <a class="btn btn-glass" href="#projets" data-sfx="open">Voir les projets</a>
+          <a class="btn btn-ghost" href="#contact" data-sfx="tick">Me contacter</a>
+        </div>
+      </div>
+
+      <a class="scroll-hint reveal-hero" href="#projets" data-sfx="tick" aria-label="Descendre vers les projets"><span></span></a>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="section projets" id="projets">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title reveal">Mes projets</h2>
+          <p class="sec-note reveal">Sites, jeux, affiches et vidéos, 2025 — 2026</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button class="pill" type="button" data-filter="all" aria-pressed="true">Tous</button>
+          <button class="pill" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="pill" type="button" data-filter="jeu" aria-pressed="false">Jeu</button>
+          <button class="pill" type="button" data-filter="affiche" aria-pressed="false">Affiches</button>
+          <button class="pill" type="button" data-filter="video" aria-pressed="false">Vidéo</button>
+        </div>
+
+        <ul class="grid" id="grid">
+          <li class="card reveal" data-cat="jeu" style="--h1:#3a2fb8;--h2:#070526">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Terminus" data-cat-label="Jeu" data-year="2026" data-desc="Jeu narratif en pixel art créé en binôme avec Benjamin Granier. Tu es le conducteur d&#x27;un train qui s&#x27;arrête dans des lieux de plus en plus absurdes : à chaque arrêt, des passagers te parlent et tes réponses changent la suite, l&#x27;inventaire et la fin." data-role="Conception et développement, en binôme" data-stack="Phaser 3 · Vite · JavaScript" data-link="https://mohamed-site-web.github.io/Terminus/" data-link-label="Jouer" data-code="https://github.com/Mohamed-Site-Web/Terminus" data-img="assets/projets/terminus.jpg" data-alt="Écran d'accueil de Terminus">
+              <span class="card-media"><img class="card-img" src="assets/projets/terminus-thumb.jpg" alt="" width="900" height="506" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-play"/></svg></span><span class="card-n">01</span></span>
+              <span class="card-meta"><span class="card-t">Terminus</span><span class="card-c">Jeu · 2026</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="web" style="--h1:#2a2fb0;--h2:#05062a">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Site web freelance" data-cat-label="Web" data-year="2026" data-desc="Conception et développement d&#x27;un site web personnel pour présenter une activité de développeur freelance, en cours depuis octobre 2026." data-role="Conception et développement" data-stack="HTML · CSS · JavaScript" data-link="https://mohamed-site-web.github.io/Site-freelance/" data-link-label="Voir le site" data-code="https://github.com/Mohamed-Site-Web/Site-freelance" data-img="assets/projets/site-freelance.jpg" data-alt="Accueil du site freelance">
+              <span class="card-media"><img class="card-img" src="assets/projets/site-freelance-thumb.jpg" alt="" style="object-position: 12% 50%" width="900" height="413" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-arrow"/></svg></span><span class="card-n">02</span></span>
+              <span class="card-meta"><span class="card-t">Site web freelance</span><span class="card-c">Web · 2026</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="jeu" style="--h1:#4a2fa8;--h2:#0a0626">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Jeu Phaser — SAÉ 301" data-cat-label="Jeu" data-year="2026" data-desc="Conception et développement d&#x27;un jeu vidéo en équipe dans le cadre de la SAÉ 301 du BUT MMI, principalement en JavaScript, de septembre à octobre 2026." data-role="Conception et développement" data-stack="Phaser · JavaScript" data-code="https://github.com/Mohamed-Site-Web/SAE-301" data-img="assets/projets/sae301.jpg" data-alt="Écran titre de Music Party">
+              <span class="card-media"><img class="card-img" src="assets/projets/sae301-thumb.jpg" alt="" width="900" height="506" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-play"/></svg></span><span class="card-n">03</span></span>
+              <span class="card-meta"><span class="card-t">Jeu Phaser — SAÉ 301</span><span class="card-c">Jeu · 2026</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="web" style="--h1:#1f55c4;--h2:#030c2c">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Optimisation web — R3.14" data-cat-label="Web" data-year="2026" data-desc="Audit et optimisation d&#x27;un site volontairement lent. Images réduites et passées en WebP avec srcset, scripts différés, CSS inutilisé retiré : environ 88 % de poids transféré en moins et un score Lighthouse mobile passé de 26 à 40." data-role="Audit, optimisation et rapport" data-stack="HTML · CSS · JavaScript · Lighthouse" data-link="https://mohamed-site-web.github.io/R314-optimisation-site/" data-link-label="Voir le site" data-code="https://github.com/Mohamed-Site-Web/R314-optimisation-site" data-img="assets/projets/r314.jpg" data-alt="Page d'accueil du site optimisé">
+              <span class="card-media"><img class="card-img" src="assets/projets/r314-thumb.jpg" alt="" style="object-position: 4% 50%" width="900" height="506" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-arrow"/></svg></span><span class="card-n">04</span></span>
+              <span class="card-meta"><span class="card-t">Optimisation web — R3.14</span><span class="card-c">Web · 2026</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="affiche" style="--h1:#5a3a8f;--h2:#0b0620">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Du rêve à l’imaginaire" data-cat-label="Affiche" data-year="2026" data-desc="Affiche de l&#x27;édition 8 du Printemps de la culture (Agglomération Provence Verte, Brignoles), du 21 mars au 2 avril 2026. Un photomontage qui fait basculer un portrait dans un univers de rêve : montgolfières, nuages, château et ailes." data-role="Création de l&#x27;affiche" data-stack="Suite Adobe (InDesign)" data-img="assets/affiches/reve-imaginaire.jpg">
+              <span class="card-media"><img class="card-img" src="assets/affiches/reve-imaginaire-thumb.jpg" alt="" width="720" height="995" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-arrow"/></svg></span><span class="card-n">05</span></span>
+              <span class="card-meta"><span class="card-t">Du rêve à l’imaginaire</span><span class="card-c">Affiche · 2026</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="affiche" style="--h1:#1f4a8f;--h2:#04102a">
+            <button type="button" class="card-btn" data-sfx="open" data-title="SUND — Affiche publicitaire" data-cat-label="Affiche" data-year="20xx" data-desc="Affiche publicitaire A3 pour SUND, un jus d&#x27;orange pressé : des oranges géantes posées dans le désert comme des pyramides, avec le slogan « Le soleil a changé de forme »." data-role="Direction artistique et photomontage" data-stack="Suite Adobe" data-img="assets/affiches/affiche-publicitaire.jpg">
+              <span class="card-media"><img class="card-img" src="assets/affiches/affiche-publicitaire-thumb.jpg" alt="" width="716" height="1000" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-arrow"/></svg></span><span class="card-n">06</span></span>
+              <span class="card-meta"><span class="card-t">SUND — Affiche publicitaire</span><span class="card-c">Affiche · 20xx</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="web" style="--h1:#5a4ae0;--h2:#0b0730">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Spoti&#x27;stat&#x27;" data-cat-label="Web" data-year="2025" data-desc="Tableau de bord d&#x27;une playlist Spotify : top 10 des artistes, répartition des genres, albums populaires et fiche détaillée de chaque morceau, à partir d&#x27;un fichier de données JSON." data-role="Conception et développement" data-stack="HTML · CSS · JavaScript · Chart.js" data-code="https://github.com/Mohamed-Site-Web/Po" data-img="assets/projets/spotistat.jpg" data-alt="Tableau de bord Spoti'stat'">
+              <span class="card-media"><img class="card-img" src="assets/projets/spotistat-thumb.jpg" alt="" style="object-position: 22% 50%" width="900" height="506" loading="lazy" decoding="async"><span class="card-play"><svg class="ic"><use href="#i-arrow"/></svg></span><span class="card-n">07</span></span>
+              <span class="card-meta"><span class="card-t">Spoti&#x27;stat&#x27;</span><span class="card-c">Web · 2025</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="jeu" style="--h1:#2b3a8f;--h2:#040820">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Jeu vidéo en équipe" data-cat-label="Jeu" data-year="2025" data-desc="Participation au développement d&#x27;un jeu vidéo pour un projet personnel, en collaboration, de juin à août 2025." data-role="Développeur" data-stack="xxx">
+              <span class="card-media"><span class="card-play"><svg class="ic"><use href="#i-play"/></svg></span><span class="card-n">08</span></span>
+              <span class="card-meta"><span class="card-t">Jeu vidéo en équipe</span><span class="card-c">Jeu · 2025</span></span>
+            </button>
+          </li>
+          <li class="card reveal" data-cat="video" style="--h1:#3d4bff;--h2:#060833">
+            <button type="button" class="card-btn" data-sfx="open" data-title="Montage vidéo xxx" data-cat-label="Vidéo" data-year="20xx" data-desc="xxx — Le contexte du projet, ton rôle et le résultat en deux ou trois phrases." data-role="Montage" data-stack="xxx">
+              <span class="card-media"><span class="card-play"><svg class="ic"><use href="#i-play"/></svg></span><span class="card-n">09</span></span>
+              <span class="card-meta"><span class="card-t">Montage vidéo xxx</span><span class="card-c">Vidéo · 20xx</span></span>
+            </button>
+          </li>
+        </ul>
+        <p class="empty" hidden>Aucun projet dans cette catégorie pour l'instant.</p>
+      </div>
+    </section>
+
+    <!-- ============ BOÎTE À OUTILS : roue rotative ============ -->
+    <section class="section clients outils" id="outils" aria-labelledby="clients-t">
+      <div class="wrap sec-head">
+        <h2 class="sec-title reveal" id="clients-t">Ma boîte à outils</h2>
+        <p class="sec-note reveal">Fais tourner la roue : glisse, utilise les flèches ou clique sur un logo.</p>
+      </div>
+      <div class="wheel reveal" data-wheel>
+        <div class="wheel-stage" tabindex="0" role="group" aria-roledescription="carrousel" aria-label="Logiciels et langages que j'utilise">
+          <div class="wheel-glow" aria-hidden="true"></div>
+          <div class="wheel-disc" aria-hidden="true">
+            <span class="ring ring-main"></span>
+            <span class="ring ring-ticks"></span>
+            <span class="ring ring-inner"></span>
+            <span class="ring-arc"></span>
+          </div>
+          <ul class="wheel-items" aria-label="Outils">
+            <li class="wheel-item" data-name="HTML" data-desc="La structure de chaque page : un code sémantique, propre et accessible."><button type="button" class="wheel-btn" tabindex="-1" aria-label="HTML"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></button></li>
+            <li class="wheel-item" data-name="CSS" data-desc="Mises en page responsives, animations et effets visuels, comme sur ce site."><button type="button" class="wheel-btn" tabindex="-1" aria-label="CSS"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg></button></li>
+            <li class="wheel-item" data-name="JavaScript" data-desc="Les interactions, les animations et toute la logique de mes jeux web."><button type="button" class="wheel-btn" tabindex="-1" aria-label="JavaScript"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></button></li>
+            <li class="wheel-item" data-name="PHP" data-desc="Le côté serveur : formulaires, données et pages dynamiques."><button type="button" class="wheel-btn" tabindex="-1" aria-label="PHP"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></svg></button></li>
+            <li class="wheel-item" data-name="WordPress" data-desc="Des sites vitrines que le client peut mettre à jour seul."><button type="button" class="wheel-btn" tabindex="-1" aria-label="WordPress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg></button></li>
+            <li class="wheel-item" data-name="Phaser" data-desc="Le moteur de mes jeux 2D, de la SAÉ 301 à Terminus."><button type="button" class="wheel-btn" tabindex="-1" aria-label="Phaser"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.6"/><ellipse cx="12" cy="12" rx="10.6" ry="3.4" fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-22 12 12)"/></svg></button></li>
+            <li class="wheel-item" data-name="Python" data-desc="Scripts, automatisation et petits outils du quotidien."><button type="button" class="wheel-btn" tabindex="-1" aria-label="Python"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg></button></li>
+            <li class="wheel-item" data-name="C++" data-desc="Les bases de l&#x27;algorithmique et de la programmation."><button type="button" class="wheel-btn" tabindex="-1" aria-label="C++"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></svg></button></li>
+            <li class="wheel-item" data-name="GitHub" data-desc="Versionner mon code, travailler en équipe et publier sur GitHub Pages."><button type="button" class="wheel-btn" tabindex="-1" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></button></li>
+            <li class="wheel-item" data-name="Suite Adobe" data-desc="Affiches, visuels et retouches photo, avec InDesign et Photoshop."><button type="button" class="wheel-btn" tabindex="-1" aria-label="Suite Adobe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.966 22.624l-1.69-4.281H8.122l3.892-9.144 5.662 13.425zM8.884 1.376H0v21.248zm15.116 0h-8.884L24 22.624Z"/></svg></button></li>
+            <li class="wheel-item" data-name="CapCut" data-desc="Montage vidéo rapide, sous-titres et formats pour les réseaux."><button type="button" class="wheel-btn" tabindex="-1" aria-label="CapCut"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h12.5L12.8 8.2H5.7v7.6h7.1l2.7 2.7H3zM21 5.5v13h-2.7V8.6zM8.6 10.6h4.6l1.4 1.4-1.4 1.4H8.6z"/></svg></button></li>
+            <li class="wheel-item" data-name="Claude Code" data-desc="Un assistant IA pour prototyper, coder et déboguer plus vite."><button type="button" class="wheel-btn" tabindex="-1" aria-label="Claude Code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></button></li>
+          </ul>
+          <div class="wheel-info" aria-live="polite">
+            <div class="wheel-logo" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></div>
+            <h3 class="wheel-name">HTML</h3>
+            <p class="wheel-desc">La structure de chaque page : un code sémantique, propre et accessible.</p>
+          </div>
+          <button class="wheel-arrow prev" type="button" aria-label="Outil précédent"><svg class="ic" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="wheel-arrow next" type="button" aria-label="Outil suivant"><svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section apropos" id="apropos">
+      <div class="wrap about">
+        <figure class="portrait reveal">
+          <img src="assets/portrait.jpg" alt="Portrait de Mohamed Bouaziz" width="900" height="1200" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <h2 class="sec-title reveal">Du code à l'image</h2>
+          <p class="lead reveal">J'aime autant développer des sites et des jeux que créer des visuels et monter des vidéos. Passer du code à la création me permet de suivre un projet dans son ensemble. Curieux et adaptable, je cherche un stage de 3 mois à partir d'avril 2027 pour contribuer à des projets concrets.</p>
+          <ul class="stats reveal">
+            <li><b data-count="3">3</b><span>projets menés</span></li>
+            <li><b data-count="6">6</b><span>langages de code</span></li>
+            <li><b data-count="4">4</b><span>langues parlées</span></li>
+          </ul>
+          <a class="btn btn-accent reveal" href="#contact" data-sfx="tick">Me contacter <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="skills">
+          <li class="reveal"><svg class="ic"><use href="#i-code"/></svg><b>Développement web</b><span>Sites en HTML, CSS, JavaScript et PHP, ou sous WordPress avec Astra et Elementor.</span></li>
+          <li class="reveal"><svg class="ic"><use href="#i-pen"/></svg><b>Création visuelle</b><span>Visuels et maquettes sur la Suite Adobe.</span></li>
+          <li class="reveal"><svg class="ic"><use href="#i-clap"/></svg><b>Montage vidéo</b><span>Montage, rythme et son sur la Suite Adobe et CapCut.</span></li>
+        </ul>
+      </div>
+
+      <div class="wrap parcours" id="parcours">
+        <div class="reveal">
+          <h3>Formation</h3>
+          <ul class="tl">
+            <li><time>2025 — 2027</time><b>BUT Métiers du Multimédia et de l'Internet</b><span>IUT de Béziers, en cours</span></li>
+            <li><time>2024 — 2025</time><b>BUT Informatique</b><span>IUT d'Aix-Marseille, site d'Arles</span></li>
+            <li><time>2021 — 2024</time><b>Baccalauréat technologique</b><span>Lycée Adam de Craponne, Salon-de-Provence</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>Expériences</h3>
+          <ul class="tl">
+            <li><time>juin — août 2025</time><b>Développeur, projet jeu vidéo</b><span>Développement d'un jeu en équipe, projet personnel</span></li>
+            <li><time>juil. — août 2022</time><b>Caissier à l'étranger</b><span>Encaissement, gestion de la caisse, accueil des clients</span></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>Langues</h3>
+          <ul class="tl">
+            <li><b>Français</b><span>Langue maternelle</span></li>
+            <li><b>Anglais</b><span>Intermédiaire</span></li>
+            <li><b>Italien</b><span>Débutant</span></li>
+            <li><b>Arabe</b><span>Débutant</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section cta">
+      <div class="wrap center">
+        <h2 class="cta-title reveal">Un stage de 3 mois<br>dès avril 2027 ?</h2>
+        <div class="cta-btns reveal">
+          <a class="btn btn-light" href="mailto:mohamed092018@gmail.com" data-sfx="open">M'écrire</a>
+          <a class="btn btn-ghost" href="#parcours" data-sfx="tick">Voir mon parcours</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="foot">
+        <div class="foot-brand">
+          <a class="foot-logo" href="#accueil" data-sfx="tick"><img src="assets/logo-mb-96.png" alt="" width="54" height="32"><span>Mohamed Bouaziz</span></a>
+          <p class="foot-pitch">Étudiant en BUT MMI à Béziers. Je crée des sites, des jeux, des affiches et des montages vidéo.</p>
+          <ul class="socials">
+            <li><a href="https://github.com/Mohamed-Site-Web" target="_blank" rel="noopener" data-sfx="tick" aria-label="GitHub"><svg class="ic"><use href="#i-github"/></svg></a></li>
+            <li><a href="#" data-sfx="tick" aria-label="LinkedIn (xxx)"><svg class="ic"><use href="#i-in"/></svg></a></li>
+            <li><a href="#" data-sfx="tick" aria-label="Instagram (xxx)"><svg class="ic"><use href="#i-insta"/></svg></a></li>
+          </ul>
+        </div>
+        <nav class="foot-col" aria-labelledby="foot-nav">
+          <h2 class="foot-t" id="foot-nav">Navigation</h2>
+          <ul>
+            <li><a href="#accueil" data-sfx="tick">Accueil</a></li>
+            <li><a href="#projets" data-sfx="tick">Projets</a></li>
+            <li><a href="#outils" data-sfx="tick">Boîte à outils</a></li>
+            <li><a href="#apropos" data-sfx="tick">À propos</a></li>
+            <li><a href="#parcours" data-sfx="tick">Parcours</a></li>
+          </ul>
+        </nav>
+        <div class="foot-col">
+          <h2 class="foot-t">En ligne</h2>
+          <ul>
+            <li><a href="https://mohamed-site-web.github.io/Terminus/" target="_blank" rel="noopener" data-sfx="tick">Terminus</a></li>
+            <li><a href="https://mohamed-site-web.github.io/Site-freelance/" target="_blank" rel="noopener" data-sfx="tick">Site freelance</a></li>
+            <li><a href="https://mohamed-site-web.github.io/R314-optimisation-site/" target="_blank" rel="noopener" data-sfx="tick">Optimisation R3.14</a></li>
+            <li><a href="https://github.com/Mohamed-Site-Web" target="_blank" rel="noopener" data-sfx="tick">Tout mon GitHub</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h2 class="foot-t">Contact</h2>
+          <ul>
+            <li><a href="mailto:mohamed092018@gmail.com" data-sfx="tick">mohamed092018@gmail.com</a></li>
+            <li><a href="tel:+33609938548" data-sfx="tick">06 09 93 85 48</a></li>
+            <li><span class="foot-loc">Béziers, France</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bar">
+        <span aria-hidden="true"></span>
+        <p>© 2026 Mohamed Bouaziz. Tous droits réservés.</p>
+        <a class="to-top" href="#accueil" data-sfx="tick">Retour en haut<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MODALE PROJET ============ -->
+  <dialog class="modal" id="modal" aria-labelledby="modal-t">
+    <div class="modal-box">
+      <button class="modal-x" type="button" data-sfx="close" aria-label="Fermer"><svg class="ic"><use href="#i-close"/></svg></button>
+      <div class="modal-media">
+        <!-- Ici : <video controls src="…"></video> ou <iframe> YouTube/Vimeo -->
+        <span class="modal-play"><svg class="ic"><use href="#i-play"/></svg></span>
+      </div>
+      <div class="modal-body">
+        <p class="modal-c"></p>
+        <h3 class="modal-t" id="modal-t"></h3>
+        <p class="modal-d"></p>
+        <dl class="modal-dl">
+          <div><dt>Rôle</dt><dd class="modal-r"></dd></div>
+          <div><dt>Outils</dt><dd class="modal-s"></dd></div>
+          <div><dt>Année</dt><dd class="modal-y"></dd></div>
+        </dl>
+        <div class="modal-links"></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
